@@ -179,7 +179,7 @@ BACKEND_PID=$!
 
 log_info "启动前端开发服务器（端口 5173）..."
 (cd "$FRONTEND_DIR" && exec ./node_modules/.bin/vite --strictPort > "$LOG_DIR/frontend.log" 2>&1) &
-FRONTEND_PID=$!
+FRONTEND_PID=$!  
 
 # ---- 仅清理本次脚本启动的进程 ----
 CLEANED=false

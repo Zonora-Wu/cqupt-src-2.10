@@ -31,7 +31,7 @@
   <a href="#项目文档">项目文档</a>
 </p>
 
-![CQUPT-SRC 未登录首页](./docs/assets/screenshots/guest-home.png)
+![CQUPT-SRC 未登录首页](./assets/readme/guest-home.png)
 
 <!-- CQUPT-SRC-DOCS-SYNC:START -->
 > 文档状态：本 README 于 2026-08-20 按当前 `main` 分支的代码、Prisma Schema、环境变量示例和本地运行结果重新整理。历史设计文档可能记录过渡方案；发生冲突时，以当前代码、数据库迁移和接口行为为准。
@@ -71,9 +71,9 @@ CQUPT-SRC 面向校园网络安全治理场景，将学生或白帽用户、审�
 
 ## 平台工作流
 
-![CQUPT-SRC 平台工作流](./docs/assets/diagrams/platform-workflow.svg)
+![CQUPT-SRC 平台工作流](./assets/readme/platform-workflow.svg)
 
-[查看可编辑 FigureSpec 源文件](./docs/assets/diagrams/specs/platform-workflow.json)
+[查看可编辑 FigureSpec 源文件](./assets/readme/specs/platform-workflow.json)
 
 重要状态变化通过站内通知触达；要求补充、审核驳回、确认有效、归档和证书签发等关键事件可进入邮件通知链路。通知读取状态同时驱动顶部铃铛和对应业务菜单的未读提示。
 
@@ -85,25 +85,25 @@ CQUPT-SRC 面向校园网络安全治理场景，将学生或白帽用户、审�
 
 用户可以按编号、标题、资产、状态、等级和提交日期检索自己的报告，并从同一列表查看详情、获取 AI 建议或补充材料。
 
-![用户漏洞工作台](./docs/assets/screenshots/user-vulnerabilities.png)
+![用户漏洞工作台](./assets/readme/user-vulnerabilities.png)
 
 ### 邮宝 AI 助手
 
 AI 助手提供历史会话、模型配置、声明式 Skill、附件分析和结构化回复。平台业务数据由后端按当前用户权限注入，前端不直接持有平台模型密钥。
 
-![邮宝 AI 助手](./docs/assets/screenshots/user-ai-assistant.png)
+![邮宝 AI 助手](./assets/readme/user-ai-assistant.png)
 
 ### 审核员漏洞管理
 
 审核员使用统一队列筛选待审、修复中和待复测报告，并在详情流程中完成判断、补充要求和复测记录。
 
-![审核员漏洞管理](./docs/assets/screenshots/auditor-review.png)
+![审核员漏洞管理](./assets/readme/auditor-review.png)
 
 ### 管理驾驶舱
 
 管理员首页聚合待审核、高风险漏洞、活跃用户、审计事件和平台分析，面向日常运营而非单纯数据展示。
 
-![管理驾驶舱](./docs/assets/screenshots/admin-dashboard.png)
+![管理驾驶舱](./assets/readme/admin-dashboard.png)
 
 ## AI 能力边界
 
@@ -120,9 +120,9 @@ AI 助手提供历史会话、模型配置、声明式 Skill、附件分析和�
 
 ## 系统架构
 
-![CQUPT-SRC 系统架构](./docs/assets/diagrams/system-architecture.svg)
+![CQUPT-SRC 系统架构](./assets/readme/system-architecture.svg)
 
-[查看可编辑 FigureSpec 源文件](./docs/assets/diagrams/specs/system-architecture.json)
+[查看可编辑 FigureSpec 源文件](./assets/readme/specs/system-architecture.json)
 
 ### 技术栈
 

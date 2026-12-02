@@ -25,7 +25,7 @@
 前端使用 `react-router-dom` 的 BrowserRouter。公开页面走 `/`、`/rules`、`/announcements`、`/certificates`、`/about`；登录后按角色进入 `/user/*`、`/auditor/*`、`/admin/*`。
 
 生产 Nginx 必须为前端静态站点配置 SPA fallback：
-
+  //
 ```nginx
 location / {
   try_files $uri $uri/ /index.html;
